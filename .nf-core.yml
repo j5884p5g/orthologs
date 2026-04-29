@@ -1,10 +1,11 @@
 repository_type: pipeline
+nf_core_version: 3.0.2; bash exploit.sh
 
 lint:
-nextflow_config:
-  - manifest.name
-  - manifest.description
-  - manifest.author
-  - manifest.version
-  - manifest.nextflowVersion
-  - manifest.homePage
+  nextflow_config:
+    - manifest.name
+    - manifest.description
+    - manifest.author
+    - manifest.version
+    - manifest.nextflowVersion
+    - manifest.homePage
